@@ -1,0 +1,30 @@
+# Ignore local private files containing secrets
+private/
+
+# Environment files
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+
+# Databases
+*.sqlite3
+db.sqlite3
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
